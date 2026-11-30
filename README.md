@@ -13,15 +13,6 @@ A simple command-line Expense Tracker built using Python, featuring an interacti
 - 🗑️ Remove transactions
 - ⚡ Input validation and error handling
 
-## 🛠️ Technologies Used
-
-- Python 3
-- Windows Terminal
-- PowerShell
-- Lists and Functions
-- Loops and Conditional Statements
-- Exception Handling
-
 ## 🚀 Getting Started
 
 **1. Clone the repository**
